@@ -1,0 +1,9 @@
+{
+  "id": "exam-wishes-4",
+  "active": true,
+  "title": "All the best for your Physics exam! 🌟",
+  "message": "You have worked hard and you are more ready than you think.\n\nGet a good night's sleep, carry your ID card and a spare pen, and read your notes calmly.\n\nBelieve in yourself. You've got this! Take deep breaths and stay calm, jo topic na aye smj mujse puch lena okay 😊\n\n- from Kunal",
+  "start": "2026-12-22",
+  "end": "2026-12-22",
+  "button": { "label": "Open my notes", "link": "#phy" }
+}
