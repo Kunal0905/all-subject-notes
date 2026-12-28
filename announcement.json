@@ -1,0 +1,9 @@
+{
+  "id": "exam-wishes-1",
+  "active": false,
+  "title": "All the best for your exams! 🌟",
+  "message": "You have worked hard and you are more ready than you think.\n\nGet a good night's sleep, carry your ID card and a spare pen, and read your notes calmly. Don't start new topics now.\n\nBelieve in yourself. You've got this!",
+  "start": "2026-12-19",
+  "end": "2026-12-31",
+  "button": { "label": "Open my notes", "link": "#home" }
+}
