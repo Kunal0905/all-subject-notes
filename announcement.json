@@ -1,0 +1,9 @@
+{
+  "id": "exam-wishes-1",
+  "active": true,
+  "title": "All the best for Milestone exam! 🌟",
+  "message": "Milestones notes uploaded!",
+  "start": "2026-12-28",
+  "end": "2026-12-29",
+  "button": { "label": "Open my notes", "link": "#home" }
+}
